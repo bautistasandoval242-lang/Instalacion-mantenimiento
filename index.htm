@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soporte Técnico Informático 2026</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="progress-bar-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <header class="top-nav glass">
+        <div class="nav-logo">
+            <i class="fas fa-laptop-code"></i> <span>BautiTecnico 2026</span>
+        </div>
+        <div class="nav-controls">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Buscar clase, tema, concepto...">
+            </div>
+            <button id="themeToggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+        </div>
+    </header>
+
+    <div class="layout-container">
+        <aside class="sidebar glass">
+            <h3>Índice Académico</h3>
+            <ul id="sidebarIndex">
+                
+                <li class="month-group">
+                    <div class="month-title">Marzo <i class="fas fa-chevron-down"></i></div>
+                    <ul class="month-classes">
+                        <li><a href="#clase-03-03">03/03 - SO y Memorias</a></li>
+                        <li><a href="#clase-06-03">06/03 - Motherboard y Booteo</a></li>
+                        <li><a href="#clase-11-03">11/03 - Repaso Memorias/Placas</a></li>
+                        <li><a href="#clase-13-03">13/03 - Salida Laboral</a></li>
+                        <li><a href="#clase-20-03">20/03 - Diagrama de Flujo</a></li>
+                        <li><a href="#clase-25-03">25/03 - SO y Atajos</a></li>
+                        <li><a href="#clase-27-03">27/03 - CPU y PSU</a></li>
+                    </ul>
+                </li>
+
+                <li class="month-group">
+                    <div class="month-title">Abril <i class="fas fa-chevron-down"></i></div>
+                    <ul class="month-classes">
+                        <li><a href="#clase-01-04">01/04 - Componentes Electrónicos</a></li>
+                        <li><a href="#clase-08-04">08/04 - Panel Frontal</a></li>
+                        <li><a href="#clase-17-04">17/04 - Diagnóstico Técnico</a></li>
+                        <li><a href="#clase-22-04">22/04 - Compatibilidad</a></li>
+                        <li><a href="#clase-24-04">24/04 - Rendimiento</a></li>
+                        <li><a href="#clase-29-04">29/04 - Normas y ESD</a></li>
+                    </ul>
+                </li>
+
+                <li class="month-group">
+                    <div class="month-title">Mayo <i class="fas fa-chevron-down"></i></div>
+                    <ul class="month-classes">
+                        <li><a href="#clase-06-05">06/05 - Ergonomía</a></li>
+                        <li><a href="#clase-08-05">08/05 - Redes e IP</a></li>
+                        <li><a href="#clase-13-05">13/05 - Stress Test</a></li>
+                        <li><a href="#quiz-section">Evaluación Final</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+        </aside>
+
+        <main class="timeline-container">
+            
+            <article class="timeline-item" id="clase-03-03">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                    <header class="class-header">
+                        <h2><i class="fas fa-calendar-day"></i> Clase 03/03/2026: Fundamentos Base</h2>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </header>
+                    <div class="class-body">
+                        <h3>Sistema Operativo</h3>
+                        <p>Es el software principal que gestiona el hardware y provee servicios a los programas. <strong>Funciones:</strong> Gestión de procesos, memoria, archivos y periféricos. <strong>Tipos:</strong> Windows, Linux, MacOS.</p>
+                        
+                        <div class="grid-2">
+                            <div class="info-card">
+                                <h4><i class="fas fa-memory"></i> RAM (Random Access Memory)</h4>
+                                <ul>
+                                    <li><strong>Función:</strong> Almacena datos temporales en uso activo.</li>
+                                    <li><strong>Velocidad:</strong> Se mide en MHz/MTs. Es volátil.</li>
+                                    <li><strong>Tipos:</strong> DDR, DDR2, DDR3, DDR4, DDR5.</li>
+                                </ul>
+                            </div>
+                            <div class="info-card">
+                                <h4><i class="fas fa-microchip"></i> ROM (Read-Only Memory)</h4>
+                                <ul>
+                                    <li><strong>Función:</strong> Memoria no volátil, contiene el arranque.</li>
+                                    <li><strong>BIOS/UEFI:</strong> Sistema básico de entrada/salida.</li>
+                                    <li><strong>Firmware:</strong> Código inyectado en el hardware.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <h3>Mantenimiento y Herramientas</h3>
+                        <p><strong>Preventivo:</strong> Limpieza física (polvo, térmicos) y lógica (software malicioso, temporales). Beneficios: Mayor vida útil, mejor rendimiento.</p>
+                        <ul>
+                            <li><strong>Herramientas:</strong> Destornilladores, Multímetro, Pinza, Pulsera ESD, Aire comprimido.</li>
+                        </ul>
+                        
+                        <h3>Actualización y Backup</h3>
+                        <p>Antes de actualizar considerar: <strong>Compatibilidad, Fuente, BIOS, Espacio físico, Drivers.</strong></p>
+                        <p><strong>Backup:</strong> Copia de seguridad de datos originales. Importancia vital ante fallos de disco o ransomware. Tipos: Completo, Incremental, Diferencial.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item" id="clase-06-03">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                    <header class="class-header">
+                        <h2><i class="fas fa-calendar-day"></i> Clase 06/03/2026: Motherboard y Booteo</h2>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </header>
+                    <div class="class-body">
+                        
+                        <h3>¿Por qué Windows se instala en C:?</h3>
+                        <p>Históricamente, A: y B: estaban reservados para disqueteras (Floppy disks). El primer disco duro instalado recibía la letra C:, convención que se mantiene hasta hoy.</p>
+                        
+                        <h3>Actualización</h3>
+                        <ul>
+                            <li><strong>De Software:</strong> Mejoras a aplicaciones específicas (ej. Chrome, Word).</li>
+                            <li><strong>De Sistema Operativo:</strong> Cambios en el núcleo del sistema (ej. Windows 10 a Windows 11).</li>
+                        </ul>
+
+                        <div class="steps-container">
+                            <h4>Pasos para Pendrive Booteable</h4>
+                            <ol>
+                                <li>Descargar ISO oficial.</li>
+                                <li>Descargar software Rufus.</li>
+                                <li>Seleccionar USB (se formateará).</li>
+                                <li>Crear dispositivo booteable.</li>
+                                <li>Configurar BIOS para arrancar desde USB.</li>
+                            </ol>
+                        </div>
+                        <p><strong>Acceso BIOS (según fabricante):</strong> F2, DEL (Supr), ESC, F10.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item" id="clase-11-03">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                    <header class="class-header">
+                        <h2><i class="fas fa-calendar-day"></i> Clase 11/03/2026: Repaso Placas y Memorias</h2>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </header>
+                    <div class="class-body">
+                        <h3>Tipos de Memoria RAM</h3>
+                        <p>Evolución técnica: DDR -> DDR2 -> DDR3 -> DDR4 -> DDR5 (Mayor ancho de banda y menor consumo energético en cada salto).</p>
+                        
+                        <h3>Tabla Comparativa: Factores de Forma de Motherboards</h3>
+                        <div class="table-responsive">
+                            <table class="modern-table">
+                                <thead>
+                                    <tr>
+                                        <th>Formato</th>
+                                        <th>Tamaño Máximo</th>
+                                        <th>Uso Principal</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>EATX</td>
+                                        <td>305 x 330 mm</td>
+                                        <td>Servidores, Entusiastas</td>
+                                    </tr>
+                                    <tr>
+                                        <td>ATX</td>
+                                        <td>305 x 244 mm</td>
+                                        <td>PC Standard, Gaming</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Micro ATX</td>
+                                        <td>244 x 244 mm</td>
+                                        <td>PC de oficina, Presupuesto</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Mini ITX</td>
+                                        <td>170 x 170 mm</td>
+                                        <td>Sistemas compactos (SFF)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item" id="clase-13-03">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                    <header class="class-header">
+                        <h2><i class="fas fa-calendar-day"></i> Clase 13/03/2026: Revista Técnico PC</h2>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </header>
+                    <div class="class-body">
+                        <div class="magazine-layout">
+                            <h3>Mantenimiento Preventivo y Salida Laboral</h3>
+                            <p>El rol del técnico es clave en corporaciones y pymes. Las tareas incluyen diagnóstico preventivo, gestión de activos y mitigación de fallos.</p>
+                            
+                            <h4>Estadísticas del Mercado</h4>
+                            <div class="stats-container">
+                                <div class="stat-box">
+                                    <span class="stat-number counter" data-target="85">0</span><span>%</span>
+                                    <p>Empresas tercerizan IT</p>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-number counter" data-target="60">0</span><span>%</span>
+                                    <p>Fallas por falta de limpieza</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item" id="clase-20-03">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                    <header class="class-header">
+                        <h2><i class="fas fa-calendar-day"></i> Clase 20/03/2026: Flujo de Información</h2>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </header>
+                    <div class="class-body">
+                        <h3>Diagrama de Funcionamiento Interno</h3>
+                        
+                        <div class="flow-diagram">
+                            <div class="flow-node">Usuario</div>
+                            <i class="fas fa-arrow-right flow-arrow"></i>
+                            <div class="flow-node">S.O.</div>
+                            <i class="fas fa-arrow-right flow-arrow"></i>
+                            <div class="flow-node highlight">CPU</div>
+                            <i class="fas fa-exchange-alt flow-arrow"></i>
+                            <div class="flow-node">RAM</div>
+                            <i class="fas fa-arrow-right flow-arrow"></i>
+                            <div class="flow-node">Almacenamiento</div>
+                            <i class="fas fa-arrow-right flow-arrow"></i>
+                            <div class="flow-node">Salida</div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item" id="clase-25-03">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                    <header class="class-header">
+                        <h2><i class="fas fa-calendar-day"></i> Clase 25/03/2026: Herramientas del Sistema</h2>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </header>
+                    <div class="class-body">
+                        <div class="grid-2">
+                            <div>
+                                <h3>Conceptos</h3>
+                                <ul>
+                                    <li><strong>Interfaz Gráfica (GUI):</strong> Entorno visual para interacción con el SO.</li>
+                                    <li><strong>Desfragmentación:</strong> Reorganiza datos en HDDs mecánicos para acceso rápido (no usar en SSDs).</li>
+                                    <li><strong>Panel de Control:</strong> Centro de configuración del sistema.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3>Herramientas y Atajos</h3>
+                                <ul class="shortcuts">
+                                    <li><kbd>Ctrl</kbd> + <kbd>C</kbd> : Copiar</li>
+                                    <li><kbd>Ctrl</kbd> + <kbd>V</kbd> : Pegar</li>
+                                    <li><kbd>Ctrl</kbd> + <kbd>Z</kbd> : Deshacer</li>
+                                </ul>
+                                <p><strong>Gestión:</strong> Administrador de tareas, Liberador de espacio, Restaurar sistema.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item" id="clase-27-03">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                    <header class="class-header">
+                        <h2><i class="fas fa-calendar-day"></i> Clase 27/03/2026: CPU y Fuentes de Poder</h2>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </header>
+                    <div class="class-body">
+                        <h3>Microprocesador</h3>
+                        <ul>
+                            <li><strong>Núcleos e Hilos:</strong> Unidades de procesamiento físico y virtual (Hyper-Threading / SMT).</li>
+                            <li><strong>Caché:</strong> Memoria ultrarrápida integrada en el CPU (L1, L2, L3).</li>
+                            <li><strong>Frecuencia:</strong> Velocidad de reloj en GHz.</li>
+                            <li><strong>TDP (Thermal Design Power):</strong> Potencia máxima que el disipador debe disipar (Ej: Intel i5-12400F tiene un TDP de 65W).</li>
+                        </ul>
+
+                        
+                        <h3>Fuente de Poder (PSU) - Códigos de Color</h3>
+                        <div class="psu-colors">
+                            <span class="badge color-yellow">Amarillo: +12V</span>
+                            <span class="badge color-red">Rojo: +5V</span>
+                            <span class="badge color-orange">Naranja: +3.3V</span>
+                            <span class="badge color-black">Negro: Tierra (GND)</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item" id="clase-01-04">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                    <header class="class-header">
+                        <h2><i class="fas fa-calendar-day"></i> Clase 01/04/2026: Electrónica de Placa Madre</h2>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </header>
+                    <div class="class-body">
+
+                        <div class="grid-3">
+                            <div class="info-card"><strong>Capacitores:</strong> Almacenan y filtran energía.</div>
+                            <div class="info-card"><strong>Resistencias:</strong> Limitan el flujo de corriente.</div>
+                            <div class="info-card"><strong>MOSFETs:</strong> Interruptores de energía.</div>
+                            <div class="info-card"><strong>Chipset:</strong> Centro de comunicaciones (North/South bridge).</div>
+                            <div class="info-card"><strong>VRM:</strong> Módulo regulador de voltaje para el CPU.</div>
+                            <div class="info-card"><strong>Cristal Oscilador:</strong> Marca los pulsos de reloj.</div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item" id="clase-08-04">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                    <header class="class-header">
+                        <h2><i class="fas fa-calendar-day"></i> Clase 08/04/2026: Panel Frontal</h2>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </header>
+                    <div class="class-body">
+                        <p>Conexiones críticas entre el gabinete y la placa madre (F_PANEL):</p>
+                        
+                        <ul class="check-list">
+                            <li><i class="fas fa-power-off"></i> <strong>Power SW:</strong> Botón de encendido (sin polaridad).</li>
+                            <li><i class="fas fa-redo"></i> <strong>Reset SW:</strong> Botón de reinicio (sin polaridad).</li>
+                            <li><i class="fas fa-hdd"></i> <strong>HDD LED:</strong> Luz de actividad de disco (tiene polaridad +/-).</li>
+                            <li><i class="fas fa-lightbulb"></i> <strong>Power LED:</strong> Luz de encendido (tiene polaridad +/-).</li>
+                            <li><i class="fas fa-volume-up"></i> <strong>Speaker:</strong> Beeper de diagnóstico POST.</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item" id="clase-17-04">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass diagnostic">
+                    <header class="class-header">
+                        <h2><i class="fas fa-calendar-day"></i> Clase 17/04/2026: Diagnóstico Técnico</h2>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </header>
+                    <div class="class-body">
+                        <div class="case-study">
+                            <h3><i class="fas fa-exclamation-triangle"></i> Caso: PC enciende 2 seg. y se apaga</h3>
+                            <p><strong>Posibles causas:</strong> Fuente defectuosa, Cortocircuito, RAM defectuosa, Sobrecalentamiento CPU, Motherboard dañada.</p>
+                            <h4>Procedimiento:</h4>
+                            <ol>
+                                <li>Desconectar todos los periféricos y discos.</li>
+                                <li>Quitar RAM y encender (escuchar pitidos de error).</li>
+                                <li>Revisar si el cooler del CPU está bien ajustado (protección térmica).</li>
+                                <li>Testear fuente de alimentación por separado (puentear cable verde/negro).</li>
+                                <li>Quitar la placa del gabinete (testear fuera para descartar corto con chasis).</li>
+                            </ol>
+                            <p><strong>Conclusión:</strong> Aislar componentes es la regla de oro para encontrar el punto de fallo.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item" id="clase-22-04">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                    <header class="class-header">
+                        <h2><i class="fas fa-calendar-day"></i> Clase 22/04/2026: Análisis de Compatibilidad</h2>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </header>
+                    <div class="class-body">
+                        <div class="case-study">
+                            <h3>Setup Entregado:</h3>
+                            <ul>
+                                <li>Intel i5-12400F (LGA 1700)</li>
+                                <li>ASUS B660M (Compatible)</li>
+                                <li>16 GB DDR5</li>
+                                <li>RTX 3060</li>
+                                <li>Fuente Genérica 500W</li>
+                            </ul>
+                            <div class="alert danger">
+                                <strong>Problemas detectados:</strong> 
+                                1. Fuente Genérica 500W insuficiente y riesgosa para una RTX 3060.
+                                2. Verificar que la ASUS B660M sea la versión específica DDR5 (existen versiones DDR4).
+                            </div>
+                            <p><strong>Recomendación Profesional:</strong> Cambiar a Fuente Certificada 80+ Bronze de 600W/650W. Confirmar compatibilidad de RAM con placa base.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item" id="clase-24-04">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                    <header class="class-header">
+                        <h2><i class="fas fa-calendar-day"></i> Clase 24/04/2026: Rendimiento y Cuellos de Botella</h2>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </header>
+                    <div class="class-body">
+                        <h3>Diagnóstico</h3>
+                        <p>Datos: CPU 15% | RAM 97% | DISCO 100% | GPU 2% (Carga: Chrome 10 pestañas).</p>
+                        
+                        <div class="charts">
+                            <div class="bar"><div class="fill" style="width: 15%; background: #4ade80;">CPU 15%</div></div>
+                            <div class="bar"><div class="fill" style="width: 97%; background: #ef4444;">RAM 97%</div></div>
+                            <div class="bar"><div class="fill" style="width: 100%; background: #ef4444;">DISCO 100%</div></div>
+                        </div>
+
+                        <p><strong>Problema:</strong> Paginación excesiva. Al faltar RAM, el SO usa el Disco Duro como memoria virtual, saturándolo al 100%.</p>
+                        <p><strong>Soluciones:</strong> Aumentar RAM (Dual Channel ideal), Cambiar HDD por SSD (vital para SO modernos), Optimizar aplicaciones de inicio.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item" id="clase-29-04">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                    <header class="class-header">
+                        <h2><i class="fas fa-calendar-day"></i> Clase 29/04/2026: Normas y ESD</h2>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </header>
+                    <div class="class-body">
+                        <h3>Seguridad Eléctrica y ESD</h3>
+                        <p><strong>ESD (Descarga Electrostática):</strong> Transferencia repentina de electricidad estática. Los componentes de PC operan a bajo voltaje y pueden ser destruidos por descargas imperceptibles para humanos.</p>
+                        <p><strong>Prevención:</strong> Uso de pulsera antiestática conectada a tierra, manipulación de placas por los bordes, evitar trabajar sobre alfombras, descargar el propio cuerpo tocando metal aterrizado.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item" id="clase-06-05">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                    <header class="class-header">
+                        <h2><i class="fas fa-calendar-day"></i> Clase 06/05/2026: Ergonomía</h2>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </header>
+                    <div class="class-body">
+                        
+                        <ul>
+                            <li><strong>Ley 19.587:</strong> Ley de Higiene y Seguridad en el Trabajo en Argentina.</li>
+                            <li><strong>TME:</strong> Trastornos Musculoesqueléticos (prevención mediante pausas activas y mobiliario).</li>
+                            <li><strong>Lux:</strong> Unidad de iluminancia. El plano de trabajo técnico requiere buena iluminación (ej. 500 a 1000 lux).</li>
+                            <li><strong>Plano de trabajo:</strong> Altura de monitor a nivel de los ojos, teclado y mouse a altura de los codos.</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item" id="clase-08-05">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                    <header class="class-header">
+                        <h2><i class="fas fa-calendar-day"></i> Clase 08/05/2026: Redes e IP</h2>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </header>
+                    <div class="class-body">
+
+                        <div class="grid-2">
+                            <div>
+                                <ul>
+                                    <li><strong>LAN:</strong> Red de Área Local.</li>
+                                    <li><strong>Dirección IP:</strong> Identificador único lógico en la red.</li>
+                                    <li><strong>DHCP:</strong> Protocolo que asigna IPs dinámicas automáticamente.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <ul>
+                                    <li><strong>Conflictos IP:</strong> Dos dispositivos con la misma IP estática en una LAN.</li>
+                                    <li><strong>IEEE:</strong> Instituto que define estándares (ej. IEEE 802.11 para Wi-Fi, 802.3 para Ethernet).</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item" id="clase-13-05">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content glass">
+                    <header class="class-header">
+                        <h2><i class="fas fa-calendar-day"></i> Clase 13/05/2026: Estresamiento de Hardware</h2>
+                        <i class="fas fa-chevron-down toggle-icon"></i>
+                    </header>
+                    <div class="class-body">
+                        <h3>Stress Testing</h3>
+                        <p><strong>Objetivo:</strong> Llevar los componentes al 100% de su capacidad para verificar estabilidad térmica y energética antes de entregar el equipo.</p>
+                        
+                        <table class="modern-table">
+                            <thead>
+                                <tr>
+                                    <th>Hardware</th>
+                                    <th>Herramienta Principal</th>
+                                    <th>Qué evalúa</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>CPU / RAM</td>
+                                    <td>Prime95 / OCCT</td>
+                                    <td>Estabilidad de núcleos, cálculo matemático, VRMs de motherboard.</td>
+                                </tr>
+                                <tr>
+                                    <td>GPU</td>
+                                    <td>FurMark</td>
+                                    <td>Temperaturas máximas, fuente de poder, artefactos de video.</td>
+                                </tr>
+                                <tr>
+                                    <td>RAM (Errores)</td>
+                                    <td>MemTest86</td>
+                                    <td>Sectores defectuosos en módulos de memoria (desde boot).</td>
+                                </tr>
+                                <tr>
+                                    <td>Almacenamiento</td>
+                                    <td>CrystalDiskInfo / Mark</td>
+                                    <td>Salud S.M.A.R.T, velocidades de lectura/escritura.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <section id="quiz-section" class="quiz-container glass">
+        <h2><i class="fas fa-graduation-cap"></i> Evaluación Final de Soporte Técnico</h2>
+        <div id="quiz-app">
+            <div id="quiz-info">Cargando 20 preguntas...</div>
+            <div id="quiz-question-container"></div>
+            <button id="nextBtn" class="btn" style="display:none;">Siguiente</button>
+            <div id="quiz-results" style="display:none;">
+                <canvas id="resultChart"></canvas>
+                <div id="certificate" class="certificate glass"></div>
+            </div>
+        </div>
+    </section>
+
+    <button id="scrollTopBtn" class="glass"><i class="fas fa-arrow-up"></i></button>
+
+    <footer class="site-footer glass">
+        <div class="footer-content">
+            <p><strong>Alumno:</strong> Bautista Sandoval</p>
+            <p><strong>Materia:</strong> Soporte Técnico Informático</p>
+            <p><strong>Año:</strong> 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
